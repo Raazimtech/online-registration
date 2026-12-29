@@ -54,3 +54,5 @@ body.auth-mode .authlayout{max-width:1120px}
  body.auth-mode .topbar{padding-left:15px}
  body.auth-mode .authlayout{padding-top:8px}
 }
+
+@media(max-width:740px){body.sidebar-open .topbar{z-index:50}body.sidebar-open .menu{position:relative;z-index:51;color:#173b32}}
