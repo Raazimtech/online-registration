@@ -1,4 +1,5 @@
 "use strict";
+/* Student and administrator workflows. */
 (()=>{
 const $=id=>document.getElementById(id),KEY="amoud_registration_v1",SESSION="amoud_session_v1",ADMIN_USER="admin",ADMIN_PASS="admin123";
 const seed={users:[],registrations:[],programmes:["Software Engineering","Information Technology","Computer Science","Cyber Security","Business Administration"],courses:[
