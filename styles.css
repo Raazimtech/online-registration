@@ -145,3 +145,12 @@ body.auth-mode .menu{display:none!important}
 
 /* Keep the first paint focused on authentication; reveal application chrome after sign-in. */
 body.auth-mode .topbar{display:none!important}
+
+/* Additional status and account-management states */
+.status.Cancelled{color:#687482;background:#edf0f2}
+#studentAccounts td{vertical-align:middle}
+#studentAccounts .small{margin:2px 2px 2px 0}
+#adminCreateStudent{margin-top:8px}
+#profileForm{max-width:850px}
+#studentUpdates .record{margin-bottom:12px}
+@media(max-width:740px){#studentAccounts table{min-width:760px}}
