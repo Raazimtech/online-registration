@@ -142,3 +142,6 @@ body.auth-mode .menu{display:none!important}
 @media(prefers-reduced-motion:reduce){
   .sidebar,.sidebar-backdrop,.menu{transition:none!important}
 }
+
+/* Keep the first paint focused on authentication; reveal application chrome after sign-in. */
+body.auth-mode .topbar{display:none!important}
