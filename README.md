@@ -18,6 +18,7 @@ Students create an account from **Create account**, then sign in with their chos
 - Personal details: full name, student ID, email, phone and year of study.
 - Academic registration: academic year, semester, programme and course selection.
 - Three-step form with required-field validation and a review/confirmation step.
+- Optional supporting document attachments (PDF, JPG or PNG; up to 3 files, 500 KB each) stored locally in the browser.
 - Unique registration reference and initial Pending status.
 - Personal registration history, status tracking and administrator messages.
 - Correction workflow: update a returned application and resubmit it.
@@ -28,7 +29,7 @@ Students create an account from **Create account**, then sign in with their chos
 - Search and filter registrations by status and academic year.
 - Review student, academic and registration details.
 - Approve, reject or request corrections with a message.
-- Status history for traceability and record deletion.
+- Status history for traceability, access to submitted supporting documents and record deletion.
 - Add/remove programmes and courses.
 - Configure registration period dates and open/closed submission status.
 - Export registration records and feedback responses to CSV.
